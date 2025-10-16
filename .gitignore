@@ -1,0 +1,25 @@
+# Dependencias de Node
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+
+# Archivos de entorno y claves
+.env
+.env.local
+
+# Builds y Bundles
+/dist
+/build
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Docker
+# Omitir archivos temporales de Docker, si los hay
+# (El Dockerfile y docker-compose.yml SÍ deben incluirse)

@@ -1,0 +1,13 @@
+# .dockerignore
+
+# Dependencias de Node.js
+node_modules
+# Archivos de registro
+npm-debug.log
+# Variables de entorno secretas
+.env
+# Archivos de test (opcional, pero buena práctica)
+test
+# Archivos de git
+.git
+.gitignore
